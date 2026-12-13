@@ -1,0 +1,2 @@
+rank,regParam,maxIter,min_votes,entrainement,train_time_min
+100,0.05,15,100,films >= 100 notes,21.29052871465683

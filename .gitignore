@@ -1,0 +1,19 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+# Dataset MovieLens (trop volumineux pour GitHub, √† t√©l√©charger sur grouplens.org)
+ml-32m/
+data/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Sujet du projet (document de l'Ècole, gardÈ en local)
+ressources/
