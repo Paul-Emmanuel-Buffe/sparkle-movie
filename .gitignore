@@ -1,0 +1,11 @@
+# Données lourdes (garder data/README.txt)
+data/*.csv
+
+# Brouillons et checkpoints Jupyter
+.ipynb_checkpoints/
+Untitled*.ipynb
+*.csv
+
+# Python / secrets
+__pycache__/
+.env
